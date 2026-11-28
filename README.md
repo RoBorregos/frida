@@ -6,12 +6,7 @@ FRIDA (**F**riendly **R**obotic **I**nteractive **D**omestic **A**ssistant) is t
 
 ## The robot
 
-- **Platform:** an xArm 6 on a custom omnidirectional base with four mecanum wheels, two NVIDIA Jetson AGX Orin, a ZED2 camera on the end effector, two RPLIDAR C1, a microphone array and a display.
-- **Software:** ROS 2 Jazzy, split into vision, HRI, manipulation and navigation modules, each in its own Docker container and connected over CycloneDDS.
-- **Manipulation:** MoveIt 2 with a geometric grasp generator that fits primitives to each object, heatmap-based placing, and a custom soft gripper with 3D-printed TPU fingers.
-- **Perception:** face recognition, pose estimation and person re-identification, plus an object detector trained from short phone videos with an automatic dataset pipeline.
-- **Interaction:** local speech recognition, wake word, text-to-speech, and a language model that turns commands into executable plans.
-- **Navigation:** Nav2 with SLAM Toolbox and MPPI on the omnidirectional base, whose STM32 firmware keeps odometry and stops safely independently of ROS.
+FRIDA is fully open source: software, firmware and hardware. It combines an xArm 6 with a custom omnidirectional base, runs ROS 2 Jazzy on two NVIDIA Jetson AGX Orin, and is developed by students across vision, HRI, manipulation and navigation. This repository references every project that makes up the robot as a submodule, so the whole system can be found and cloned from one place.
 
 ## Repositories
 
