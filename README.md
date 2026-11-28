@@ -13,7 +13,7 @@ FRIDA is fully open source: software, firmware and hardware. It combines an xArm
 | Area | Repository |
 |---|---|
 | Software (ROS 2, all modules) | [home2](https://github.com/RoBorregos/home2) |
-| Object dataset pipeline | [home-pipelines](https://github.com/RoBorregos/home-pipelines) |
+| Vision and language training pipelines | [home-pipelines](https://github.com/RoBorregos/home-pipelines) |
 | Omnidirectional base firmware | [home-custom-base](https://github.com/RoBorregos/home-custom-base) |
 | Omnidirectional base CAD | [FRIDA-CAD](https://github.com/RoBorregos/FRIDA-CAD) |
 
