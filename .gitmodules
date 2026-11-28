@@ -1,0 +1,16 @@
+[submodule "home2"]
+	path = home2
+	url = https://github.com/RoBorregos/home2
+	branch = main
+[submodule "home-pipelines"]
+	path = home-pipelines
+	url = https://github.com/RoBorregos/home-pipelines
+	branch = main
+[submodule "home-custom-base"]
+	path = home-custom-base
+	url = https://github.com/RoBorregos/home-custom-base
+	branch = main
+[submodule "FRIDA-CAD"]
+	path = FRIDA-CAD
+	url = https://github.com/RoBorregos/FRIDA-CAD
+	branch = main
